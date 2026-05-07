@@ -1,1 +1,3 @@
 # Tutorial_lab
+* Highly confidencial ...no copy right strike it is just for learning the tools and modern things by respective domain ..the list will come soon ...for lab oriented learning ....
+*  meow meow meow warning 3 times 
